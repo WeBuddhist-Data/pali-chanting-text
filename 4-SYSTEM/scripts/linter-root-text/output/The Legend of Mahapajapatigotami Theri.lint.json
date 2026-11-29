@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "source": "1-SOURCES/Translations/english/The Legend of Mahapajapatigotami Theri.md",
+  "validated_at": "2026-11-12T05:04:52.735298+00:00",
+  "notes": [
+    "wiki: not set (optional)",
+    "date: not set (optional)",
+    "commentary_of: not set (optional)",
+    "root_text: '1-SOURCES/Text/Mahāpajāpatigotamītherīapadānaṃ.md'",
+    "source: source = 'http://www.apadanatranslation.org/text/chapter-4/poem-017/'",
+    "durchens: 0 from 0 durchen definition(s); footnotes: 120 from 120 footnote definition(s), placed by position",
+    "toc: 1 headers found"
+  ],
+  "warnings": [
+    "translator 'Jonathan S. Walters': no BDRC or OP id provided (add [bdrc:ID] or [op:ID]) — skipped"
+  ],
+  "text_input": {
+    "bdrc": null,
+    "wiki": null,
+    "date": null,
+    "title": {
+      "en": "The Legend of Mahapajapatigotami Theri"
+    },
+    "alt_titles": [
+      {
+        "en": "The Legend of Mahāpajāpatīgotamī Therī"
+      },
+      {
+        "en": "Gotamī"
+      },
+      {
+        "en": "The Mahāpajāpatī Apadāna"
+      }
+    ],
+    "language": "en",
+    "commentary_of": null,
+    "translation_of": "mYjGACxVGdxBmiN9KoMKG",
+    "category_id": "XfCwZpoJMtfO7s0laQkdK",
+    "license": "cc-by-nc-sa",
+    "contributions": null,
+    "tag_ids": [
+      "296WZOr8MXWteSqBBI7pl",
+      "FZ5STsdU0eLvo7Nb2CpvH"
+    ]
+  }
+}

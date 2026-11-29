@@ -311,6 +311,11 @@ def extract_text_input(lint_path, source_stem=None):
         raise ValueError(f"no text_input found in {lint_path.name}")
     clean = {k: v for k, v in text_input.items() if not _is_empty(v)}
 
+    # A translation inherits its tags from the text it translates: the API
+    # refuses tag_ids on a text created with translation_of (HTTP 404).
+    if clean.get("translation_of") and clean.pop("tag_ids", None) is not None:
+        print("  INFO tag_ids: not sent — a translation inherits the root text's tags", file=sys.stderr)
+
     if "alt_titles" not in clean:
         print("  WARN alt_titles: missing — ignored", file=sys.stderr)
 
