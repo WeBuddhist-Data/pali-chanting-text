@@ -17,6 +17,7 @@ tag_ids: ["296WZOr8MXWteSqBBI7pl", "FZ5STsdU0eLvo7Nb2CpvH"]
 
 # Karaṇīya Mettā Sutta ^0
 
+
 Karaṇīyamatthakusalena, yantaṃ santaṃ padaṃ abhisamecca. ^0-1
 
 Sakko ujū ca suhujū ca, suvaco cassa mudu anatimānī. ॥1॥ ^0-2

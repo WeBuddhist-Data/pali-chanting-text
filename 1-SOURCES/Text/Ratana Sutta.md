@@ -17,60 +17,70 @@ tag_ids: ["296WZOr8MXWteSqBBI7pl", "FZ5STsdU0eLvo7Nb2CpvH"]
 
 # Ratana Sutta ^0
 
-Yānīdha bhūtāni samāgatāni, ^0-1
+Yānīdha bhūtāni samāgatāni,  
+Bhummāni vā yāni va antalikkhe;  
+Sabbeva bhūtā sumanā bhavantu,  
+Athopi sakkacca suṇantu bhāsitaṃ.
 
-Bhummāni vā yāni vā antalikkhe. ^0-2
 
-Sabbeva bhūtā sumanā bhavantu, ^0-3
+Tasmā hi bhūtā nisāmetha sabbe,  
+Mettaṃ karotha mānusiyā pajāya;  
+Divā ca ratto ca haranti ye baliṃ,  
+Tasmā hi ne rakkhatha appamattā.
 
-Athopi sakkacca suṇantu bhāsitaṃ. ॥1॥ ^0-4
 
-Tasmā hi bhūtā nisāmetha sabbe, ^0-5
+Yaṃ kiñci vittaṃ idha vā huraṃ vā,  
+Saggesu vā yaṃ ratanaṃ paṇītaṃ;  
+Na no samaṃ atthi tathāgatena,  
+Idampi buddhe ratanaṃ paṇītaṃ;  
+Etena saccena suvatthi hotu.
 
-Mettaṃ karotha mānusiyā pajāya. ^0-6
 
-Divā ca ratto ca haranti ye baliṃ, ^0-7
+Khayaṃ virāgaṃ amataṃ paṇītaṃ,  
+Yadajjhagā sakyamunī samāhito;  
+Na tena dhammena samatthi kiñci,  
+Idampi dhamme ratanaṃ paṇītaṃ;  
+Etena saccena suvatthi hotu.
 
-Tasmā hi ne rakkhatha appamattā. ॥2॥ ^0-8
 
-Yaṃ kiñci vittaṃ idha vā huraṃ vā, ^0-9
+Yaṃ buddhaseṭṭho parivaṇṇayī suciṃ,  
+Samādhimānantarikaññamāhu;  
+Samādhinā tena samo na vijjati,  
+Idampi dhamme ratanaṃ paṇītaṃ;  
+Etena saccena suvatthi hotu.
 
-Saggesu vā yaṃ ratanaṃ paṇītaṃ. ^0-10
 
-Na no samaṃ atthi tathāgatena, ^0-11
+Ye puggalā aṭṭha sataṃ pasatthā,  
+Cattāri etāni yugāni honti;  
+Te dakkhiṇeyyā sugatassa sāvakā,  
+Etesu dinnāni mahapphalāni;  
+Idampi saṅghe ratanaṃ paṇītaṃ;  
+Etena saccena suvatthi hotu.
 
-Idampi buddhe ratanaṃ paṇītaṃ. ^0-12
 
-Etena saccena suvatthi hotu. ॥3॥ ^0-13
+Kiñcāpi so kamma karoti pāpakaṃ,  
+Kāyena vācā uda cetasā vā;  
+Abhabbo so tassa paṭicchadāya,  
+Abhabbatā diṭṭhapadassa vuttā;  
+Idampi saṅghe ratanaṃ paṇītaṃ;  
+Etena saccena suvatthi hotu.
 
-Khayaṃ virāgaṃ amataṃ paṇītaṃ, ^0-14
+Vanappagumbe yatha phussitagge,  
+Gimhānamāse paṭhamasmiṃ gimhe;  
+Tathūpamaṃ dhammavaraṃ adesayi,  
+Nibbānagāmiṃ paramaṃ hitāya;  
+Idampi buddhe ratanaṃ paṇītaṃ;  
+Etena saccena suvatthi hotu.
 
-Yadajjhagā Sakyamunī samādhiṃ. ^0-15
+Varo varaññū varado varāharo,  
+Anuttaro dhammavaraṃ adesayi;  
+Idampi buddhe ratanaṃ paṇītaṃ;  
+Etena saccena suvatthi hotu.
 
-Na tena dhammena samatthi kiñci, ^0-16
+Khīṇaṃ purāṇaṃ nava natthi sambhavaṃ,  
+Virattacittāyatike bhavasmiṃ;  
+Te khīṇabījā avirūḷhichandā,  
+Nibbanti dhīrā yathāyaṃ padīpo;  
+Idampi saṅghe ratanaṃ paṇītaṃ;  
+Etena saccena suvatthi hotu.
 
-Idampi dhamme ratanaṃ paṇītaṃ. ^0-17
-
-Etena saccena suvatthi hotu. ॥4॥ ^0-18
-
-Yaṃ buddhasettho parivaṇṇayī suciṃ, ^0-19
-
-Samādhimānantarikaññamāhu. ^0-20
-
-Samādhinā tena samo na vijjati. ^0-21
-
-Idampi dhamme ratanaṃ paṇītaṃ. ^0-22
-
-Etena saccena suvatthi hotu. ॥5॥ ^0-23
-
-Ye puggalā aṭṭha sataṃ pasatthā, ^0-24
-
-Cattāri etāni yugāni honti. ^0-25
-
-Te dakkhiṇeyyā sugatassa sāvakā, ^0-26
-
-Etesu dinnāni mahapphalāni. ^0-27
-
-Idampi saṅghe ratanaṃ paṇītaṃ. ^0-28
-
-Etena saccena suvatthi hotu. ॥6॥ ^0-29
